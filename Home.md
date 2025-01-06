@@ -46,3 +46,18 @@ The format for this list is as seen here:
       "weight": 481
     }
   ]`
+Above you can see the weighted list for the vanilla sheep colors (Not including the parameter will default to those colors, so you will not have to enter them if you want it to use the vanilla system).
+Entering the parameter but leaving it empty will cause the color of the sheep to always default to white.
+
+## Biomes
+This is very simple, it is a list of the biomes that this variant of sheep will spawn in.
+This will not cause sheep to actually spawn in this biome if they did not before, but if they are somehow spawned in this biome for any reason, they will have a chance to be this variant.
+There are three ways to enter this parameter:
+* Tag: `"biomes": "#minecraft:is_overworld"` (Will include all biomes in this tag).
+* Biome id: `"biomes": "minecraft:snowy_taiga"` (Will include specifically this biome).
+* Biome id list: `"biomes": [
+		"minecraft:snowy_taiga",
+		"minecraft:basalt_deltas",
+		"minecraft:end_highlands"
+	]` (Will include all listed biomes).
+If this parameter is not included, the sheep will not have any valid biomes and such can only be seen if you use commands to create one.
