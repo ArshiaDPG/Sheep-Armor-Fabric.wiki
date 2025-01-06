@@ -61,3 +61,10 @@ There are three ways to enter this parameter:
 		"minecraft:end_highlands"
 	]` (Will include all listed biomes).
 If this parameter is not included, the sheep will not have any valid biomes and such can only be seen if you use commands to create one.
+
+# Possible issues
+
+### If you cannot put the sheep armor on a type of modded sheep
+I'm really sorry, but due to incompatibility with some mods, the types of sheep that can accept armor is controlled by a tag (Tag is called "armor_compatible_sheep").
+
+If you see that a type of modded sheep can have armor without issue, please let me know so I can add it to the tag, otherwise this is a measure to avoid broken behavior with other mods where compatibility is currently considered impossible.
